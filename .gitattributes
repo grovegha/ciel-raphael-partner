@@ -1,0 +1,6 @@
+# Exclude bundled third-party skill engines/references from GitHub Linguist stats
+skills/ui-ux-pro-max/** linguist-vendored
+optional-plugins/rea-deconstructor/skills/reverse-engineer-anything/** linguist-vendored
+
+# Surface Markdown rules/skills alongside PowerShell automation in language bar
+*.md linguist-detectable=true
