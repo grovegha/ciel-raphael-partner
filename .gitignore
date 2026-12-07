@@ -1,0 +1,10 @@
+# Backup snapshots created by sync-config.ps1
+.backups/
+
+# Local private overrides & machine-specific MCP config
+*.local.*
+plugins/*/mcp_config.json
+
+# Python bytecode cache
+__pycache__/
+*.py[cod]

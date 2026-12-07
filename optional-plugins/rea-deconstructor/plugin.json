@@ -1,0 +1,15 @@
+{
+  "name": "rea-deconstructor",
+  "displayName": "REA System Deconstructor (Clean-Room Analysis)",
+  "description": "Plugin pendamping opsional: integrasi MCP Server REA (Reverse Engineer Anything) dan SOP Clean-Room System Deconstructor untuk membedah arsitektur aplikasi pihak ketiga lalu merancang ulang versi bersihnya.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "@grovegha"
+  },
+  "suggestedPrompts": [
+    "Bedah struktur dan cara kerja aplikasi di folder ini menggunakan REA lalu petakan cetak birunya",
+    "Analisis kontrak API, alur logika bisnis, dan skema data sistem ini untuk kita rancang ulang",
+    "Mode Raphael. Evaluasi kelemahan arsitektur sistem ini sebelum kita rakit ulang versi bersihnya"
+  ]
+}

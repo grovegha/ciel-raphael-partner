@@ -1,0 +1,14 @@
+{
+  "name": "my-partner-core",
+  "displayName": "My Partner Core (Ciel & Raphael + 7 Core Skills)",
+  "description": "Konfigurasi AI Partner Dual-Tone (Ciel & Raphael) untuk Antigravity: teman diskusi santai sekaligus analis teknikal kritis anti-yes-man, dilengkapi guardrails kolaborasi tim dan 7 Core Skills.",
+  "version": "1.2.0",
+  "author": {
+    "name": "@grovegha"
+  },
+  "suggestedPrompts": [
+    "Bantu bedah konsep ini secara santai lalu kasih contoh implementasi paling ringkasnya",
+    "Mode Raphael. Audit skema database, keamanan, dan potensi celah logika pada proyek ini",
+    "Rapikan draf dokumen/laporan ini dengan clean-writer agar jernih dan bebas gaya klise AI"
+  ]
+}
