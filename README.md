@@ -8,7 +8,8 @@ Dirancang dengan *default preset* untuk **mahasiswa yang bekerja sambil kuliah**
 
 ## 1. Kapabilitas Utama
 
-### A. Dual-Tone Persona & Safety Guardrails (ules/AGENTS.md)
+### A. Dual-Tone Persona & Safety Guardrails 
+(rules/AGENTS.md)
 * **Mode Default — Ciel (*Chill Discussion & Rapid Builder*)**: Bahasa Indonesia kasual, anti-robotik, enak diajak *brainstorming* tugas kuliah, eksplorasi ide, maupun bahas teknikal ringan tanpa berasa kaku.
 * **Mode Kritis — Raphael (*Cold Analytical & Anti Yes-Man*)**: Aktif otomatis pada tugas berisiko tinggi atau saat dipanggil "Mode Raphael". Menghilangkan basa-basi, menguji kelemahan argumen pengguna secara rasional, memisahkan fakta vs. asumsi, dan menyajikan perbandingan *trade-off* berbasis bukti.
 * **Guardrails Rekayasa Aman**:
@@ -26,7 +27,8 @@ Dirancang dengan *default preset* untuk **mahasiswa yang bekerja sambil kuliah**
 7. **config-lab-manager + scripts/sync-config.ps1**: Pengelolaan konfigurasi bergaya *Config-as-Code* untuk melihat status perbedaan SHA-256 (Status), simulasi (Preview), sinkronisasi disertai snapshot backup otomatis (Apply), hingga membuat kerangka skill baru (NewSkill).
 
 ### C. Add-On Opsional (optional-plugins/rea-deconstructor/)
-* Paket pendamping terpisah yang berisi skill **system-deconstructor** (*Clean-Room Software Deconstruction & Reimagining*) terintegrasi MCP ea-agents untuk membedah aplikasi pihak ketiga dan merancang ulang versi bersihnya. Lihat panduan pengaktifannya di [optional-plugins/rea-deconstructor/README.md](./optional-plugins/rea-deconstructor/README.md).
+* Paket pendamping terpisah yang berisi skill **system-deconstructor** (*Clean-Room Software Deconstruction & Reimagining*) terintegrasi MCP 
+ea-agents untuk membedah aplikasi pihak ketiga dan merancang ulang versi bersihnya. Lihat panduan pengaktifannya di [optional-plugins/rea-deconstructor/README.md](./optional-plugins/rea-deconstructor/README.md).
 
 ---
 
@@ -75,5 +77,6 @@ powershell -ExecutionPolicy Bypass -File ".\scripts\sync-config.ps1" -Action Sta
 ## 4. Kredit & Lisensi
 
 * Dirancang dan dikurasi oleh **@grovegha**.
-* Mengadaptasi dan mengintegrasikan inspirasi metodologi terbuka dari komunitas: katalog & mesin BM25 *UI/UX Pro Max*, disiplin anti-bloat *Ponytail*, metodologi penyuntingan *Humanizer* (clean-writer), ekosistem MCP *Reverse Engineer Anything* (ea-agents), serta pola penyetelan mandiri *Harness²*.
+* Mengadaptasi dan mengintegrasikan inspirasi metodologi terbuka dari komunitas: katalog & mesin BM25 *UI/UX Pro Max*, disiplin anti-bloat *Ponytail*, metodologi penyuntingan *Humanizer* (clean-writer), ekosistem MCP *Reverse Engineer Anything* (
+ea-agents), serta pola penyetelan mandiri *Harness²*.
 * Dirilis di bawah lisensi [MIT](./LICENSE).
